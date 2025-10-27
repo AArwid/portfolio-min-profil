@@ -11,8 +11,11 @@ body{
 #header{
     width: 100%;
     height: 100vh;
-    background-image: url(bilder/WIN_20251001_20_06_24_Pro.jpg);
+    background-image: url(bilder/WIN_20250826_10_29_00_Pro.jpg);
     background-size: cover;
-    background-position: center;
-    
+    background-position: center;    
+}
+.conatiner{
+    padding: 10% 10px;
+
 }
