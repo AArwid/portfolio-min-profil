@@ -70,12 +70,16 @@ nav ul li a:hover::after{
 /*-------About ME----------*/
 /*.minbild{
     width: 60%;
-    height: 60%h;  
+    height: 60%;  800
 }*/
 /*@media screen and (min-width 640px) {
     
 }*/
-
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
 #about{
     padding: 80px 80px 5px;
     color: #fff;
@@ -89,7 +93,7 @@ nav ul li a:hover::after{
     flex-basis: 35%;    
 }
 .about-col-1 img{
-    width: 170%;    
+    width: 100%;    
     border-radius: 15px;
 }
 .about-col-2{
