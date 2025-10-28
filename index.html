@@ -39,23 +39,55 @@
                     <p>awdnalnwjdjkawndakjwdkawndkakwdjkajwdnawd
                         awdawdkalwdnawdnawndajwdnawdjnakwndawdawd
                         adwawdawdawdawdawdawdadawdadawdawdlakwdmalwkmd
-                        awdakdmawkdkoanwdkanwdlnaldnalwdnlawkdnawldnwad
+                        awdakdmawkdkoanwdkanwdlnaldnalwdnlawkdnawldnwad</p>
                      <div class="tab-titles">
-                        <p class="tab-links active-link">skills</p>
-                        <p class="tab-links">Experience</p>
-                        <p class="tab-links">Edjucation</p>
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('Experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('edjucation')">Edjucation</p>
                      </div>   
-                     <div class="tab-contenets">
+                     <div class="tab-contents active-tab" id="skills">
                         <ul>
-                            <li><span>Blockchain</span><br>blockchain dapps</li>
-                            <li><span>Web Developer</span><br>Developer</li>
-                            <li><span>App Developer4</span><br>building apps</li>
+                            <li><span>Insert text</span><br>Insert text</li>
+                            <li><span>Insert text</span><br>Developer</li>
+                            <li><span>Insert text</span><br>building apps</li>
+                        </ul>
+                        <div class="tab-contents" id="Experience">
+                        <ul>
+                            <li><span>Insert text</span><br>blockchain dapps</li>
+                            <li><span>Insert text</span><br>Developer</li>
+                            <li><span>Insert text</span><br>building apps</li>
+                        </ul>
+                        <div class="tab-contents" id="edjucation">
+                        <ul>
+                            <li><span>Insert text</span><br>Insert</li>
+                            <li><span>Insert text</span><br>insert</li>
+                            <li><span>Insert text</span><br>Insert</li>
                         </ul>
                      </div>
-                    </p>
+                    
                 </div>
             </div>
         </div>
     </section>
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontenets = document.getElementsByClassName("tab-contents");
+       
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab")
+            }
+        
+    </script>
+
+
+
 </body>
 </html>

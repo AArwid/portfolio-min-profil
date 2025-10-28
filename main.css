@@ -120,7 +120,7 @@ nav ul li a:hover::after{
     transition-duration: 0.5s;
 }
 .tab-links.active-link::after{
-    width: 810%;
+    width: 50%;
 
 }
 .tab-contenets ul li span{
@@ -128,6 +128,12 @@ nav ul li a:hover::after{
     margin: 10px 0;   
 }
 .tab-contenets ul li span{
-    color: #ff004f;
-    font-size: #b5b5b5;
+    color: #b5b5b5;
+    font-size: 14px;
+}
+.tab-contenets{
+    display: none;
+}
+.tab-contenets.active-tab{
+    display: block;
 }
