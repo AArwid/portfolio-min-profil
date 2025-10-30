@@ -1,3 +1,14 @@
+/*------------layout sida----------*/
+.container{
+   max-width: 80%;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+
+/*------------layout sida----------*/
+
+
 *{
     margin: 0;
     padding: 0;
@@ -17,13 +28,11 @@ body{
 }
 .conatiner{
     padding: 10px 10%;
-
 }
 #logo{
     width: 100px;
     height: 100px;
 }
-
 nav{
     display: flex;
     align-items: center;
@@ -34,8 +43,7 @@ nav ul li{
     display: inline-block;
     list-style: none;
     margin: 10px 20px;
-    font-size: 20px;
-    
+    font-size: 20px; 
 }
 nav ul li a{
     color: #fff;
@@ -68,8 +76,7 @@ nav ul li a:hover::after{
     color: #ff004f;
 }
 /*-------About ME----------*/
-/*@media screen and (min-width 640px) { 
-}*/
+
 img {
   width: 100%;
   height: auto;
@@ -274,6 +281,7 @@ img {
     margin-right: 15px;
     font-size: 25px;
 }
+
 .social-icons{
     margin-top: 30px;
 }
@@ -292,4 +300,97 @@ img {
 .btn.btn2{
     display: inline-block;
     background-color: #ff004f;
+}
+.contact-right form{
+    width: 100%;
+}
+form input, form textarea{
+    width: 100%;
+    border: 0;
+    outline: none;
+    background: #262626;
+    padding: 15px;
+    margin: 15px 0;
+    color: #fff;
+    font-size: 18px;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 6px;
+}
+form btn2{
+    padding: 14px;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.copyright{
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    background: #262626;
+    font-weight: 300;
+    margin-top: 20px;
+}
+.copyright i{
+    color: #ff004f;
+}
+
+/*------------css for Phone screen------------*/
+
+nav .fa-solid{
+   display: none;
+}
+
+@media only screen and (max-width: 600px){
+    .header-texts{
+        margin-top: 100%;
+        font-size: 16px;
+    }
+    .header-texts h1{
+        font-size: 30px;
+    }
+    nav .fa-solid{
+    display: block;
+    font-size: 25px;
+    }
+    nav ul{
+        background: #ff004f;
+        position: fixed;
+        top: 0;
+        right: -200px;
+        width: 200px;
+        height: 100vh;
+        padding-top: 50px;
+        z-index: 2;
+        transition: right 0.5s;
+    }
+    nav ul li{
+        display: block;
+        margin: 25px;
+    }
+    nav ul .fa-solid{
+        position: absolute;
+        top: 25px;
+        left: 25px;
+        cursor: pointer;
+    }
+    .sub-title{
+        font-size: 40px;
+    }
+    .about-col-1, .about-col-2{
+        flex-basis: 100%;
+    }
+    .about-col-1{
+        margin-bottom: 30px;
+    }
+    .about-col-2{
+        font-size: 14px;
+    }
+    .tab-links{
+        font-size: 16px;
+        margin-right: 40px;
+    }
+
+     
+
 }
