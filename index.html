@@ -10,7 +10,7 @@
 </head>
 <body>
 <main>
-    <div id="header">
+    <header>
         <div class="conatiner">
             <nav>
                 <img id="logo" src="bilder/logo.png" alt="logo">
@@ -20,22 +20,22 @@
                     <li><a href="#services">Services</a></li>
                     <li><a href="#portfolio">Portfolio</a></li>
                     <li><a href="#contact">Contact</a></li>
-                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                    <button aria-label="Toggle menu" onclick="closemenu()"><i class="fa-solid fa-bars"></i></button>
                 </ul>
-                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+                <button aria-label="Toggle menu" onclick="openmenu()"><i class="fa-solid fa-bars"></i></button>
             </nav>
             <div class="header-texts">
                 <p>Blockchain Developer</p>
                 <h1>Hello Im <span>Arwid</span><br>from Sweden</h1>
             </div>
         </div>
-    </div>
+    </header>
     <!-------about me-------------------->
     <section id="about">
         <div class="container"id>
             <div class="row">
                 <div class="about-col-1">
-                <img class="minbild" src="bilder/WIN_20250826_10_29_00_Pro.jpg" height="720" width="1280" >
+                <img class="minbild" alt="Picture of Arwid" src="bilder/WIN_20250826_10_29_00_Pro.jpg" height="720" width="1280" >
                 </div>
                 <div class="about-col-1">
                     <h1 class="subtitle">About Me</h1>
@@ -43,9 +43,9 @@
                         About me About me About me About me About me About me About me 
                     </p>
                      <div class="tab-titles">
-                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
-                        <p class="tab-links" onclick="opentab('Experience')">Experience</p>
-                        <p class="tab-links" onclick="opentab('Edjucation')">Edjucation</p>
+                        <p tabindex="0" class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p tabindex="0" class="tab-links" onclick="opentab('Experience')">Experience</p>
+                        <p tabindex="0" class="tab-links" onclick="opentab('Edjucation')">Edjucation</p>
                      </div>   
                      <div class="tab-contents active-tab" id="skills">
                         <ul>
@@ -78,23 +78,23 @@
 <!--------services--------------->
 <div id="services">
     <div class="container">
-        <h1 class="subtitle">My Services</h1>
+        <h2 class="subtitle">My Services</h2>
         <div class="services-list">
             <div>
                 <i class="fa-solid fa-cube"></i>
-                <h2>Blockchain Serveloper</h2>
+                <h3>Blockchain Serveloper</h3>
                 <p> DESCRIPTION INSERT</p>
                 <a href="">Learn More</a>
             </div>
             <div>
                 <i class="fa-solid fa-crop"></i>
-                <h3>UX/UI Designer</h3>
+                <h4>UX/UI Designer</h4>
                 <p> DESCRIPTION INSERT</p>
                 <a href="">Learn More</a>
             </div>
             <div>
                 <i class="fa-solid fa-code"></i>
-                <h4>Web Developer   </h4>
+                <h5>Web Developer   </h5>
                 <p> DESCRIPTION INSERT</p>
                 <a href="">Learn More</a>
             </div>
@@ -106,12 +106,12 @@
 
 <div id="portfolio">
     <div class="container">
-         <h1 class="subtitle">My Work</h1>
+         <h6 class="subtitle">My Work</h6>
          <div class="work-list">
             <div class="work">
                 <img src="bilder/bild 1.jpg" alt="">
                 <div class="layer">
-                    <h3>Social Media App</h3>
+                    <h7>Social Media App</h7>
                     <p>INSERT TEXT INSERT TEXT INSERT TEXT INSERT TEXT
                         INSERT TEXT
                     </p>
@@ -131,7 +131,7 @@
             <div class="work">
                 <img src="bilder/bild 1.jpg" alt="">
                        <div class="layer">
-                    <h3>Social Media App</h3>
+                    <h2>Social Media App</h2>
                     <p>INSERT TEXT INSERT TEXT INSERT TEXT INSERT TEXT
                         INSERT TEXT
                     </p>
@@ -153,12 +153,12 @@
             <p><i class="fa-solid fa-paper-plane"></i> Email@yahoo.se</p>
             <p><i class="fa-solid fa-phone-volume"></i>Phone Number</p>
                 <div class="social-icons">
-                  <a href=""><i class="fa-brands fa-instagram"></i></a>
-                  <a href=""><i class="fa-brands fa-twitter"></i></a>
-                  <a href=""><i class="fa-brands fa-linkedin"></i></a>  
+                  <a aria-label="instagram" href=""><i class="fa-brands fa-instagram"></i></a>
+                  <a aria-label="twitter" href=""><i class="fa-brands fa-twitter"></i></a>
+                  <a aria-label="linkedin" href=""><i class="fa-brands fa-linkedin"></i></a>  
                 </div> 
                 
-                <a href="bilder/Mitt cv.pdf" download class="btn btn2">Download CV</a>   
+                <a href="bilder/Mitt_cv.pdf" download class="btn btn2">Download CV</a>   
                
         </div>
         <div class="contact-right">
